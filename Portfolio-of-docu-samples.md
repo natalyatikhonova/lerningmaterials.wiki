@@ -6,4 +6,3 @@ This is a text
 --- | --- | ---
 | 200 mln | 150 mln | 300 mln |
 
-![](https://github.com/natalyatikhonova/lerningmaterials/commits?author=natalyatikhonova)
