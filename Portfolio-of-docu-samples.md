@@ -1,3 +1,7 @@
 # Title
 ## Sub-title
 This is a text
+
+| Year 1 | Year 2 | Year 3 |
+--- | --- | ---
+| 200 mln | 150 mln | 300 mln |
